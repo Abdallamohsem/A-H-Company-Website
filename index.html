@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A&H Company - Professional Web Design & Development Services in Egypt">
+    <meta name="keywords" content="web design, web development, mobile apps, e-commerce, SEO, Egypt, فيصل, الجيزة">
+    <meta name="author" content="A&H Company">
+    <meta name="robots" content="index, follow">
+    
+    <title>A&H Company | تصميم مواقع احترافي | Web Design Egypt</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="images/logo.png">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-container">
+            <!-- Logo -->
+            <a href="index.html" class="logo">
+                <img src="اللوجو.jpeg" alt="A&H Logo" class="logo-img">
+                <span class="logo-text">A&H</span>
+            </a>
+            
+            <!-- Navigation Menu -->
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="#home" data-translate="home">الرئيسية</a></li>
+                    <li><a href="#portfolio" data-translate="portfolio">أعمالنا</a></li>
+                    <li><a href="#services" data-translate="ourServices">خدماتنا</a></li>
+                    <li><a href="#about" data-translate="aboutUs">من نحن</a></li>
+                    <li><a href="#contact" data-translate="contact">اتصل بنا</a></li>
+                </ul>
+            </nav>
+            
+            <!-- Header Actions -->
+            <div class="header-actions">
+                <!-- Search Box -->
+                <div class="search-box">
+                    <input type="text" class="search-input" data-placeholder="searchPlaceholder" placeholder="بحث...">
+                    <div class="search-dropdown"></div>
+                </div>
+                
+                <!-- Language Selector -->
+                <div class="language-selector">
+                    <button class="language-btn">AR</button>
+                    <div class="language-dropdown">
+                        <div class="language-option" data-lang="ar">العربية</div>
+                        <div class="language-option" data-lang="en">English</div>
+                        <div class="language-option" data-lang="ru">Русский</div>
+                    </div>
+                </div>
+                
+                <!-- Auth Buttons -->
+                <div class="auth-buttons">
+                    <button class="btn btn-primary btn-login" onclick="showLoginModal()" data-translate="login">تسجيل الدخول</button>
+                    <button class="btn btn-secondary btn-register" onclick="showRegisterModal()" data-translate="register">إنشاء حساب</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Hero Section with Video Background -->
+        <section id="home" class="hero-section">
+            <!-- Video Background -->
+            <video class="video-background" autoplay muted loop playsinline poster="images/hero-poster.jpg">
+                <source src="فيديو الصفحه الرئيسيه.mp4" type="video/mp4">
+                <!-- Fallback: if no video, use image -->
+            </video>
+            
+            <!-- Video Overlay -->
+            <div class="video-overlay"></div>
+            
+            <!-- Hero Content -->
+            <div class="hero-content">
+                <h1 class="hero-title" data-translate="heroTitle">تصميم مواقع احترافي</h1>
+                <p class="hero-subtitle" data-translate="heroSubtitle">نحول أفكارك إلى واقع رقمي مذهل</p>
+                <div class="hero-buttons">
+                    <a href="#portfolio" class="btn btn-cta btn-cta-primary" data-translate="viewPortfolio">شاهد أعمالنا</a>
+                    <a href="#contact" class="btn btn-cta btn-cta-secondary" data-translate="contactUs">تواصل معنا</a>
+                </div>
+            </div>
+            
+            <!-- Audio Control -->
+            <button class="audio-control" onclick="toggleAudio()" title="تشغيل/إيقاف الموسيقى">
+                <i class="fas fa-volume-up"></i>
+            </button>
+            
+            <!-- Hidden Audio Element -->
+            <audio id="bgMusic" loop>
+                <source src="موسيقي برمجه .mp3" type="audio/mp3">
+            </audio>
+        </section>
+
+        <!-- Moving Portfolio Section -->
+        <section id="portfolio" class="portfolio-moving">
+            <h2 class="section-title" data-translate="ourWorks">أعمالنا</h2>
+            <video class="video-background" autoplay muted loop playsinline poster="images/hero-poster.jpg">
+                <source src="فيديو الصفحه الرئيسيه.mp4" type="video/mp4">
+                <!-- Fallback: if no video, use image -->
+            </video>
+            <div class="portfolio-track">
+                <!-- Portfolio Item 1 -->
+                <div class="portfolio-item">
+                    <img src="اللوجو.jpeg" alt="متجر إلكتروني" class="portfolio-image">
+                    <div class="portfolio-info">
+                        <h3 class="portfolio-title">متجر إلكتروني</h3>
+                        <p class="portfolio-desc">متجر متكامل مع بوابة دفع</p>
+                        <div class="portfolio-price">150$</div>
+                        <div class="portfolio-duration">30 يوم</div>
+                    </div>
+                </div>
+                
+                <!-- Portfolio Item 2 -->
+                <div class="portfolio-item">
+                    <img src="images/portfolio/portfolio2.jpg" alt="موقع شركة" class="portfolio-image">
+                    <div class="portfolio-info">
+                        <h3 class="portfolio-title">موقع شركة</h3>
+                        <p class="portfolio-desc">موقع احترافي للشركات</p>
+                        <div class="portfolio-price">100$</div>
+                        <div class="portfolio-duration">15 يوم</div>
+                    </div>
+                </div>
+                
+                <!-- Portfolio Item 3 -->
+                <div class="portfolio-item">
+                    <img src="images/portfolio/portfolio3.jpg" alt="تطبيق موبايل" class="portfolio-image">
+                    <div class="portfolio-info">
+                        <h3 class="portfolio-title">تطبيق موبايل</h3>
+                        <p class="portfolio-desc">تطبيق IOS و Android</p>
+                        <div class="portfolio-price">300$</div>
+                        <div class="portfolio-duration">45 يوم</div>
+                    </div>
+                </div>
+                
+                <!-- Portfolio Item 4 -->
+                <div class="portfolio-item">
+                    <img src="images/portfolio/portfolio4.jpg" alt="منصة تعليمية" class="portfolio-image">
+                    <div class="portfolio-info">
+                        <h3 class="portfolio-title">منصة تعليمية</h3>
+                        <p class="portfolio-desc">منصة تعلم إلكتروني</p>
+                        <div class="portfolio-price">250$</div>
+                        <div class="portfolio-duration">40 يوم</div>
+                    </div>
+                </div>
+                
+                <!-- Portfolio Item 5 -->
+                <div class="portfolio-item">
+                    <img src="images/portfolio/portfolio5.jpg" alt="نظام إدارة" class="portfolio-image">
+                    <div class="portfolio-info">
+                        <h3 class="portfolio-title">نظام إدارة</h3>
+                        <p class="portfolio-desc">نظام متكامل لإدارة الأعمال</p>
+                        <div class="portfolio-price">400$</div>
+                        <div class="portfolio-duration">60 يوم</div>
+                    </div>
+                </div>
+                
+                <!-- Portfolio Item 6 -->
+                <div class="portfolio-item">
+                    <img src="images/portfolio/portfolio6.jpg" alt="موقع شخصي" class="portfolio-image">
+                    <div class="portfolio-info">
+                        <h3 class="portfolio-title">موقع شخصي</h3>
+                        <p class="portfolio-desc">موقع بورتفوليو شخصي</p>
+                        <div class="portfolio-price">80$</div>
+                        <div class="portfolio-duration">10 أيام</div>
+                    </div>
+                </div>
+                
+                <!-- Duplicate for continuous scroll -->
+                <div class="portfolio-item">
+                    <img src="images/portfolio/portfolio1.jpg" alt="متجر إلكتروني" class="portfolio-image">
+                    <div class="portfolio-info">
+                        <h3 class="portfolio-title">متجر إلكتروني</h3>
+                        <p class="portfolio-desc">متجر متكامل مع بوابة دفع</p>
+                        <div class="portfolio-price">150$</div>
+                        <div class="portfolio-duration">30 يوم</div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item">
+                    <img src="images/portfolio/portfolio2.jpg" alt="موقع شركة" class="portfolio-image">
+                    <div class="portfolio-info">
+                        <h3 class="portfolio-title">موقع شركة</h3>
+                        <p class="portfolio-desc">موقع احترافي للشركات</p>
+                        <div class="portfolio-price">100$</div>
+                        <div class="portfolio-duration">15 يوم</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services-section">
+            <h2 class="section-title" data-translate="ourServices">خدماتنا</h2>
+            <div class="services-grid">
+                <!-- Service 1 -->
+                <div class="service-card">
+                    <div class="service-icon">🌐</div>
+                    <h3 class="service-title" data-translate="webDesign">تصميم مواقع</h3>
+                    <p class="service-desc">تصميم مواقع احترافية عصرية وجذابة</p>
+                    <div class="service-price">100$</div>
+                </div>
+                
+                <!-- Service 2 -->
+                <div class="service-card">
+                    <div class="service-icon">💻</div>
+                    <h3 class="service-title" data-translate="webDevelopment">تطوير ويب</h3>
+                    <p class="service-desc">تطوير مواقع متقدمة بأحدث التقنيات</p>
+                    <div class="service-price">150$</div>
+                </div>
+                
+                <!-- Service 3 -->
+                <div class="service-card">
+                    <div class="service-icon">📱</div>
+                    <h3 class="service-title" data-translate="mobileApp">تطبيقات موبايل</h3>
+                    <p class="service-desc">تطبيقات IOS و Android احترافية</p>
+                    <div class="service-price">300$</div>
+                </div>
+                
+                <!-- Service 4 -->
+                <div class="service-card">
+                    <div class="service-icon">🛒</div>
+                    <h3 class="service-title" data-translate="eCommerce">متجر إلكتروني</h3>
+                    <p class="service-desc">متجر متكامل مع بوابة دفع وآمنة</p>
+                    <div class="service-price">200$</div>
+                </div>
+                
+                <!-- Service 5 -->
+                <div class="service-card">
+                    <div class="service-icon">📈</div>
+                    <h3 class="service-title" data-translate="seo">تحسين SEO</h3>
+                    <p class="service-desc">تحسين محركات البحث لموقعك</p>
+                    <div class="service-price">80$</div>
+                </div>
+                
+                <!-- Service 6 -->
+                <div class="service-card">
+                    <div class="service-icon">🔧</div>
+                    <h3 class="service-title" data-translate="maintenance">صيانة مواقع</h3>
+                    <p class="service-desc">صيانة وتحديث مستمر للموقع</p>
+                    <div class="service-price">50$</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Offers Section -->
+        <section id="offers" class="offers-section">
+            <h2 class="section-title" data-translate="offers">العروض الخاصة</h2>
+            <div class="offers-grid">
+                <!-- Offer 1 -->
+                <div class="offer-card">
+                    <div class="offer-badge">خصم 25%</div>
+                    <img src="images/offers/offer1.jpg" alt="باقةStartup" class="offer-image">
+                    <div class="offer-content">
+                        <h3 class="offer-title">باقةStartup</h3>
+                        <p class="offer-desc">موقع متكامل + SEO مجاني</p>
+                        <div class="offer-price">
+                            <span class="old-price">200$</span>
+                            <span class="new-price">150$</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Offer 2 -->
+                <div class="offer-card">
+                    <div class="offer-badge">خصم 20%</div>
+                    <img src="images/offers/offer2.jpg" alt="باقة المتجر" class="offer-image">
+                    <div class="offer-content">
+                        <h3 class="offer-title">باقة المتجر</h3>
+                        <p class="offer-desc">متجر إلكتروني كامل متكامل</p>
+                        <div class="offer-price">
+                            <span class="old-price">300$</span>
+                            <span class="new-price">250$</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Offer 3 -->
+                <div class="offer-card">
+                    <div class="offer-badge">خصم 30%</div>
+                    <img src="images/offers/offer3.jpg" alt="باقة الأعمال" class="offer-image">
+                    <div class="offer-content">
+                        <h3 class="offer-title">باقة الأعمال</h3>
+                        <p class="offer-desc">موقع + تطبيق + صيانة سنة</p>
+                        <div class="offer-price">
+                            <span class="old-price">500$</span>
+                            <span class="new-price">400$</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section">
+            <div class="about-container">
+                <div class="about-content">
+                    <h2 data-translate="aboutUs">من نحن</h2>
+                    <p>شركة A&H هي شركة متخصصة في تصميم وتطوير المواقع الإلكترونية والتطبيقات المتنقلة. نتميز بخبرة واسعة في تقديم حلول تقنية مبتكرة واحترافية لعملائنا في مصر والشرق الأوسط.</p>
+                    <p>نحن نؤمن بأن كل مشروع هو قصة فريدة، ونعمل على تحويل رؤاكم إلى واقع رقمي مذهل باستخدام أحدث التقنيات والأساليب.</p>
+                    
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">150+</span>
+                            <span class="stat-label" data-translate="projects">مشروع</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">100+</span>
+                            <span class="stat-label" data-translate="clients">عميل</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">5+</span>
+                            <span class="stat-label" data-translate="years">سنوات خبرة</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">24/7</span>
+                            <span class="stat-label">دعم فني</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Auto-Changing Images Carousel -->
+                <div class="about-carousel">
+                    <img src="images/about/about1.jpg" alt="About A&H 1" class="carousel-image active">
+                    <img src="images/about/about2.jpg" alt="About A&H 2" class="carousel-image">
+                    <img src="images/about/about3.jpg" alt="About A&H 3" class="carousel-image">
+                    <img src="images/about/about4.jpg" alt="About A&H 4" class="carousel-image">
+                    <img src="images/about/about5.jpg" alt="About A&H 5" class="carousel-image">
+                    
+                    <div class="carousel-indicators">
+                        <span class="indicator active"></span>
+                        <span class="indicator"></span>
+                        <span class="indicator"></span>
+                        <span class="indicator"></span>
+                        <span class="indicator"></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="testimonials" class="testimonials-section">
+            <h2 class="section-title" data-translate="testimonials">آراء العملاء</h2>
+            <div class="testimonials-grid">
+                <!-- Testimonial 1 -->
+                <div class="testimonial-card">
+                    <p class="testimonial-text">خدمة ممتازة وأنيقة. أنصح الجميع بالتعامل مع A&H. النتائج كانت超出预期!</p>
+                    <div class="testimonial-author">
+                        <img src="images/clients/client1.jpg" alt="أحمد محمد" class="author-avatar">
+                        <div class="author-info">
+                            <h4>أحمد محمد</h4>
+                            <span>CEO, شركة الأمل</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 2 -->
+                <div class="testimonial-card">
+                    <p class="testimonial-text">فريق محترف وسريع في التنفيذ. النتائج كانت أفضل من المتوقع. الموقع يعمل بسلاسة!</p>
+                    <div class="testimonial-author">
+                        <img src="images/clients/client2.jpg" alt="سارة علي" class="author-avatar">
+                        <div class="author-info">
+                            <h4>سارة علي</h4>
+                            <span>مديرة تسويق</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 3 -->
+                <div class="testimonial-card">
+                    <p class="testimonial-text">Great experience! The website works smoothly and the design is beautiful. Highly recommended!</p>
+                    <div class="testimonial-author">
+                        <img src="images/clients/client3.jpg" alt="John Smith" class="author-avatar">
+                        <div class="author-info">
+                            <h4>John Smith</h4>
+                            <span>Entrepreneur</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <h2 class="section-title" data-translate="contact">اتصل بنا</h2>
+            <div class="contact-container">
+                <!-- Contact Form -->
+                <form id="contactForm" class="contact-form">
+                    <h3 class="form-title">اطلب عرض سعر الآن</h3>
+                    
+                    <div class="form-group">
+                        <label data-translate="name">الاسم</label>
+                        <input type="text" name="name" required placeholder="أدخل اسمك">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label data-translate="email">البريد الإلكتروني</label>
+                        <input type="email" name="email" required placeholder="أدخل بريدك الإلكتروني">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label data-translate="phone">رقم الهاتف</label>
+                        <input type="tel" name="phone" required placeholder="+20 01040092611">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label data-translate="serviceType">نوع الخدمة</label>
+                        <select name="service">
+                            <option value="web-design">تصميم مواقع</option>
+                            <option value="web-development">تطوير ويب</option>
+                            <option value="mobile-app">تطبيقات موبايل</option>
+                            <option value="ecommerce">متجر إلكتروني</option>
+                            <option value="seo">تحسين SEO</option>
+                            <option value="maintenance">صيانة مواقع</option>
+                            <option value="other">أخرى</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label data-translate="workDescription">وصف العمل المطلوب</label>
+                        <textarea name="description" placeholder="اشرح لنا مشروعك بالتفصيل..."></textarea>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>طريقة الدفع</label>
+                        <div class="payment-options">
+                            <div class="payment-option selected">
+                                <input type="radio" name="payment" value="half" checked hidden>
+                                <h4>دفع نصفي</h4>
+                                <p>50% الآن - 50% بعد الانتهاء</p>
+                            </div>
+                            <div class="payment-option">
+                                <input type="radio" name="payment" value="full" hidden>
+                                <h4>دفع كامل</h4>
+                                <p>دفع المبلغ كاملاً مقدماً</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <button type="submit" class="btn-submit" data-translate="submit">إرسال</button>
+                </form>
+                
+                <!-- Contact Info -->
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3 data-translate="location">موقعنا</h3>
+                            <p>فيصل، الجيزة، مصر<br>شارع الهرم الرئيسي</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>الهاتف</h3>
+                            <p>+20 01040092611</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>البريد الإلكتروني</h3>
+                            <p>abdallahkop@gmail.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>ساعات العمل</h3>
+                            <p>السبت - الخميس: 9ص - 6م<br>الجمعة: إجازة</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Map Section -->
+        <section class="map-section">
+            <div class="map-container">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3456.523456789!2d31.201!3d29.987!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMznCsDU5JzEyLjYiTiAzMcKwMTInMDAuMCJF!5e0!3m2!1sen!2seg!4v1600000000000!5m2!1sen!2seg" 
+                    allowfullscreen="" 
+                    loading="lazy">
+                </iframe>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <!-- Company Info -->
+            <div class="footer-section">
+                <h3>A&H Company</h3>
+                <p>شركة متخصصة في تصميم وتطوير المواقع الإلكترونية والتطبيقات المتنقلة. نوفر حلول تقنية مبتكرة واحترافية.</p>
+                <div class="social-links">
+                    <a href="https://wa.me/2001040092611" class="social-link" target="_blank" title="WhatsApp">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                    <a href="https://facebook.com/ahcompany" class="social-link" target="_blank" title="Facebook">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="https://instagram.com/ahcompany" class="social-link" target="_blank" title="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="https://linkedin.com/in/ahcompany" class="social-link" target="_blank" title="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="https://github.com/ahcompany" class="social-link" target="_blank" title="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Quick Links -->
+            <div class="footer-section">
+                <h3>روابط سريعة</h3>
+                <ul class="footer-links">
+                    <li><a href="#home">الرئيسية</a></li>
+                    <li><a href="#portfolio">أعمالنا</a></li>
+                    <li><a href="#services">خدماتنا</a></li>
+                    <li><a href="#about">من نحن</a></li>
+                    <li><a href="#contact">اتصل بنا</a></li>
+                </ul>
+            </div>
+            
+            <!-- Services -->
+            <div class="footer-section">
+                <h3>خدماتنا</h3>
+                <ul class="footer-links">
+                    <li><a href="#services">تصميم مواقع</a></li>
+                    <li><a href="#services">تطوير ويب</a></li>
+                    <li><a href="#services">تطبيقات موبايل</a></li>
+                    <li><a href="#services">متجر إلكتروني</a></li>
+                    <li><a href="#services">تحسين SEO</a></li>
+                </ul>
+            </div>
+            
+            <!-- Contact Info -->
+            <div class="footer-section">
+                <h3>تواصل معنا</h3>
+                <ul class="footer-links">
+                    <li><i class="fas fa-map-marker-alt"></i> فيصل، الجيزة، مصر</li>
+                    <li><i class="fas fa-phone"></i> +20 01040092611</li>
+                    <li><i class="fas fa-envelope"></i> abdallahkop@gmail.com</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2026 A&H Company. جميع الحقوق محفوظة | Designed by Abdullah</p>
+        </div>
+    </footer>
+
+    <!-- Chatbot -->
+    <div class="chatbot-container">
+        <button class="chatbot-toggle" title="تحدث معنا">
+            <i class="fas fa-comments"></i>
+        </button>
+        <div class="chatbot-box">
+            <div class="chatbot-header">
+                <h3>A&H Assistant</h3>
+                <button class="chatbot-close">&times;</button>
+            </div>
+            <div class="chatbot-messages"></div>
+            <div class="chatbot-input">
+                <input type="text" placeholder="اكتب رسالتك...">
+                <button class="chatbot-send">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Auth Modal -->
+    <div id="authModal" class="modal">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <h2>تسجيل الدخول</h2>
+            <form id="authForm">
+                <div class="form-group">
+                    <label>البريد الإلكتروني</label>
+                    <input type="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label>كلمة المرور</label>
+                    <input type="password" name="password" required>
+                </div>
+                <button type="submit" class="btn-submit">دخول</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Admin Panel -->
+    <div class="admin-panel">
+        <div class="admin-header">
+            <h3>لوحة التحكم</h3>
+            <button class="admin-close">&times;</button>
+        </div>
+        <div class="admin-content">
+            <div class="admin-stat">
+                <span>زوار الموقع</span>
+                <span id="visitorCount">0</span>
+            </div>
+            <div class="admin-stat">
+                <span>إجمالي الطلبات</span>
+                <span id="leadCount">0</span>
+            </div>
+            <div class="admin-stat">
+                <span>طلبات جديدة</span>
+                <span id="newLeadCount">0</span>
+            </div>
+            <div class="leads-list" id="leadsList">
+                <!-- Leads will be loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>
